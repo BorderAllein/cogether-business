@@ -611,3 +611,6 @@ body{background:var(--sand);color:#fff}
 .wk__n{text-align:center;font-size:.82rem;color:rgba(255,255,255,.6);margin:1.6rem auto 0;max-width:62ch}
 @media(max-width:980px){.wk{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.wk{grid-template-columns:1fr}}
+
+/* Wissen-Navigation: einzeilig auf Desktop */
+@media(min-width:961px){.nav{gap:.8rem}.nav a{white-space:nowrap;font-size:.84rem}.hd__in{gap:.9rem}}

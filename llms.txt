@@ -10,7 +10,7 @@
 
 ## Stand
 
-Zuletzt aktualisiert: 09.11.2026.
+Zuletzt aktualisiert: 18.12.2026.
 
 ## Seiten
 
@@ -26,6 +26,11 @@ Zuletzt aktualisiert: 09.11.2026.
 - [Zusammenarbeit](https://business.cogether.de/zusammenarbeit/): Ablauf und Formate
 - [Rahmen & Datenschutz](https://business.cogether.de/sicherheit/)
 - [Über uns](https://business.cogether.de/ueber-uns/): Sven und Angie
+- [Wissen](https://business.cogether.de/wissen/): Kurz erklärte Rechtsgrundlagen mit Quellen für Einrichtungen
+- [Gefährdungsbeurteilung psychische Belastung](https://business.cogether.de/wissen/psychische-belastung-gefaehrdungsbeurteilung/)
+- [Betriebliches Eingliederungsmanagement (BEM)](https://business.cogether.de/wissen/betriebliches-eingliederungsmanagement-bem/)
+- [Coaching oder Therapie: Abgrenzung](https://business.cogether.de/wissen/coaching-oder-therapie-abgrenzung/)
+- [Ehrenamtspauschale](https://business.cogether.de/wissen/ehrenamtspauschale-wertschaetzung-entlastung/)
 - [Häufige Fragen](https://business.cogether.de/faq/)
 - [Kontakt](https://business.cogether.de/kontakt/)
 
